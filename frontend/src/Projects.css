@@ -1,0 +1,86 @@
+.projects-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  background: #f3f4f6;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.projects-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.projects-add-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.projects-table-wrapper {
+  background: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.projects-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.projects-table th {
+  background: #e5e7eb;
+  padding: 16px;
+  text-align: left;
+  font-size: 17px;
+}
+
+.projects-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.projects-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.view-btn,
+.edit-btn,
+.delete-btn {
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: #2563eb;
+}
+
+.edit-btn {
+  background: #f59e0b;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.no-projects {
+  text-align: center;
+  padding: 25px;
+  font-size: 18px;
+}
